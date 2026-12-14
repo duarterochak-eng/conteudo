@@ -1,15 +1,12 @@
 {
-  "atualizada_em": "2026-09-29",
-  "verificada_em": "2026-09-29",
+  "atualizada_em": "2026-12-14",
+  "verificada_em": "2026-12-14",
   "modelo_base": "gpt-6-luna",
   "cambio": {
-    "brl_por_usd": 5.2204,
+    "brl_por_usd": 5.7407,
     "iof": 0.035,
-    "data": "2026-09-29",
-    "fontes": [
-      "https://www.piranot.com.br/2026/09/29/noticias/economia/dolar-ptax-fecha-em-r-52204-nesta-terca-feira-veja-a-cotacao-oficial/",
-      "https://oantagonista.com.br/brasil/compras-internacionais-em-2026-veja-como-ficam-com-a-nova-taxa-do-iof/"
-    ]
+    "data": "2026-12-11",
+    "fontes": ["https://www.piranot.com.br/2026/12/11/noticias/economia/dolar-ptax-fecha-em-r-57407-nesta-sexta-feira-11-12-2026-veja-a/", "https://www.jb.com.br/editorias/2026/12/04/iof-cartao-de-credito-internacional-2026-3-5-por-cento-viagem.html"]
   },
   "provedores": [
     {
@@ -29,100 +26,93 @@
       "provedor": "openai",
       "nome": "Free",
       "preco_brl_mes": 0,
-      "detalhe": "GPT-5.6 Luna no chat. GPT-6 Luna no app pro computador.",
-      "fontes": ["https://chatgpt.com/pricing", "https://openai.com/index/introducing-gpt-6-sol-and-luna/"],
-      "verificado_em": "2026-09-29"
+      "detalhe": "GPT-6 Luna no chat e no app pro computador.",
+      "fontes": ["https://community.openai.com/t/gpt-6-is-now-rolling-out-to-all-chatgpt-users/1404163", "https://community.openai.com/t/announcing-gpt-6-sol-and-gpt-6-luna-in-the-api-codex-and-chatgpt/1399925", "https://chatgpt.com/pricing/"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "openai-go",
       "provedor": "openai",
       "nome": "Go",
       "preco_brl_mes": 39.99,
-      "detalhe": "Mais limite que o Free. Cobrado em reais no Brasil.",
-      "fontes": [
-        "https://forbes.com.br/escolhas-do-editor/2025/10/openai-lanca-chatgpt-go-no-brasil-e-firma-parceria-inedita-com-o-nubank/",
-        "https://horadecodar.com.br/chatgpt-go/"
-      ],
-      "verificado_em": "2026-09-29"
+      "detalhe": "Mais limite que o Free. Cobrado em reais no Brasil. Pode ter anúncios.",
+      "fontes": ["https://chatgpt.com/pricing/", "https://viniensina.com.br/chatgpt-go/", "https://horadecodar.com.br/chatgpt-go/"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "openai-plus",
       "provedor": "openai",
       "nome": "Plus",
       "preco_usd_mes": 20,
-      "detalhe": "GPT-5.6 Sol no chat. Astra (com limite menor), 6.1 Sol, Sol e Luna no Work e no Codex.",
-      "fontes": ["https://chatgpt.com/pricing", "https://theaicareerlab.com/blog/chatgpt-pricing-plans-explained"],
-      "verificado_em": "2026-09-29"
+      "detalhe": "GPT-6.2 no chat. GPT-6.3 Astra no ChatGPT e no Codex. GPT-6.2 Sol no Work e no Codex.",
+      "fontes": ["https://learn.chatgpt.com/docs/pricing", "https://deploymentsafety.openai.com/gpt-6-2-chatgpt", "https://openai.com/index/introducing-gpt-6-3-astra/", "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "openai-pro-100",
       "provedor": "openai",
       "nome": "Pro 100",
       "preco_usd_mes": 100,
-      "detalhe": "Entrada do Pro, com Astra no chat. Sem o modo Ultrafast (mais velocidade).",
-      "fontes": ["https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers", "https://chatgpt.com/pricing"],
-      "verificado_em": "2026-09-29"
+      "detalhe": "Entrada do Pro, com mais limite que o Plus. Inclui a GPT-6.3 Astra.",
+      "fontes": ["https://community.openai.com/t/introducing-new-100-month-pro-tier/1378752", "https://learn.chatgpt.com/docs/pricing", "https://openai.com/index/introducing-gpt-6-3-astra/"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "openai-pro-200",
       "provedor": "openai",
       "nome": "Pro 200",
       "preco_usd_mes": 200,
-      "detalhe": "Mais limite que o Pro 100. A partir de 30/10, o limite no Work e no Codex cai de 20x para 10x o do Plus.",
-      "fontes": ["https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers", "https://thenextweb.com/news/openai-devday-pro-200-usage-cut-pro-500-plan"],
-      "verificado_em": "2026-09-29"
+      "detalhe": "Plano do meio do Pro. Tem o modo Ultrafast (mais velocidade) na GPT-6.2 Sol, só no Codex.",
+      "fontes": ["https://learn.chatgpt.com/docs/pricing", "https://learn.chatgpt.com/docs/agent-configuration/speed.md", "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "openai-pro-500",
       "provedor": "openai",
       "nome": "Pro 500",
       "preco_usd_mes": 500,
-      "detalhe": "25x o limite do Plus. É o único com o modo Ultrafast (mais velocidade).",
-      "fontes": ["https://openai.com/index/devday-2026-recap/", "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"],
-      "verificado_em": "2026-09-29"
+      "detalhe": "Modo Ultrafast (mais velocidade) na GPT-6.2 Sol e na GPT-6.2 Astra.",
+      "fontes": ["https://learn.chatgpt.com/docs/pricing", "https://learn.chatgpt.com/docs/agent-configuration/speed.md", "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "claude-free",
       "provedor": "anthropic",
       "nome": "Free",
       "preco_brl_mes": 0,
-      "detalhe": "Sonnet 5.5 no chat.",
-      "fontes": ["https://claude.com/pricing", "https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/"],
-      "verificado_em": "2026-09-29"
+      "detalhe": "Claude grátis, com uso limitado.",
+      "fontes": ["https://claude.com/pricing"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "claude-pro",
       "provedor": "anthropic",
       "nome": "Pro",
       "preco_usd_mes": 20,
-      "detalhe": "Sonnet 5.5 e Opus 5.5, com mais limite que o Free.",
-      "fontes": ["https://claude.com/pricing"],
-      "verificado_em": "2026-09-29"
+      "detalhe": "Mais limite que o Free e inclui o Claude Code. O Fable é pago à parte, com créditos de uso.",
+      "fontes": ["https://claude.com/pricing", "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan", "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "claude-max",
       "provedor": "anthropic",
       "nome": "Max",
       "preco_usd_mes": 100,
-      "detalhe": "Escolhe entre 5x e 20x o limite do Pro. Inclui o Fable 5.1.",
-      "fontes": ["https://claude.com/pricing"],
-      "verificado_em": "2026-09-29",
-      "a_partir_de": true
+      "detalhe": "5x o limite do Pro. Inclui o Fable, até metade do limite semanal.",
+      "fontes": ["https://claude.com/pricing", "https://support.claude.com/en/articles/11049741-what-is-the-max-plan"],
+      "verificado_em": "2026-12-14"
+    },
+    {
+      "id": "claude-ultra",
+      "provedor": "anthropic",
+      "nome": "Ultra",
+      "preco_usd_mes": 200,
+      "detalhe": "10x o limite semanal do Pro. Em conta verificada, sem o limite de 5 horas. Inclui o Fable, até metade do limite semanal.",
+      "fontes": ["https://claude.com/pricing", "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan"],
+      "verificado_em": "2026-12-14"
     }
   ],
   "modelos": [
-    {
-      "id": "gpt-5-6-luna",
-      "provedor": "openai",
-      "nome": "GPT-5.6 Luna",
-      "cargo": "Estagiária do grátis",
-      "status": "atual",
-      "descricao": "Padrão no ChatGPT Free e Go. Conversa do dia a dia.",
-      "plano_minimo": "openai-free",
-      "pill": "claro",
-      "fontes": ["https://chatgpt.com/pricing"],
-      "verificado_em": "2026-09-29"
-    },
     {
       "id": "gpt-6-luna",
       "provedor": "openai",
@@ -132,83 +122,71 @@
       "status": "atual",
       "desde": "2026-09-22",
       "preco_entrada_usd": 0.1,
-      "descricao": "Resumo, legenda, lista. De graça no app do ChatGPT pro computador.",
+      "descricao": "Resumo, legenda, lista. De graça no chat e no app do ChatGPT pro computador.",
       "onde": "Também no Work e no Codex, a partir do Plus.",
       "plano_minimo": "openai-free",
       "pill": "laranja",
-      "fontes": ["https://openai.com/index/introducing-gpt-6-sol-and-luna/"],
-      "verificado_em": "2026-09-29"
+      "fontes": ["https://developers.openai.com/api/docs/pricing", "https://community.openai.com/t/gpt-6-is-now-rolling-out-to-all-chatgpt-users/1404163", "https://community.openai.com/t/announcing-gpt-6-sol-and-gpt-6-luna-in-the-api-codex-and-chatgpt/1399925"],
+      "verificado_em": "2026-12-14"
     },
     {
-      "id": "gpt-5-6-sol",
+      "id": "gpt-6-2-sol",
       "provedor": "openai",
-      "nome": "GPT-5.6 Sol",
-      "cargo": "Atendente (geração anterior)",
-      "status": "anterior",
-      "descricao": "Modelo do chat no Plus e no Pro.",
-      "plano_minimo": "openai-plus",
-      "pill": "claro",
-      "fontes": ["https://theaicareerlab.com/blog/chatgpt-pricing-plans-explained"],
-      "verificado_em": "2026-09-29"
-    },
-    {
-      "id": "gpt-6-sol",
-      "provedor": "openai",
-      "nome": "GPT-6 Sol",
+      "nome": "GPT-6.2 Sol",
       "cargo": "Atendente",
-      "status": "atual",
-      "desde": "2026-09-22",
+      "desde": "2026-11-17",
       "preco_entrada_usd": 2,
-      "descricao": "Atendimento, código, trabalho do dia a dia pesado.",
+      "descricao": "Mesmo preço da Sol anterior. Segundo a OpenAI, chega quase no nível da Astra 6.2 em programação, por cerca de um quinto do custo.",
       "onde": "No Work e no Codex, a partir do Plus.",
       "plano_minimo": "openai-plus",
       "pill": "claro",
-      "fontes": ["https://openai.com/index/introducing-gpt-6-sol-and-luna/"],
-      "verificado_em": "2026-09-29"
+      "fontes": ["https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531", "https://developers.openai.com/api/docs/pricing", "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"],
+      "status": "atual",
+      "verificado_em": "2026-12-14"
     },
     {
-      "id": "gpt-6-1-sol",
+      "id": "gpt-6-2-astra",
       "provedor": "openai",
-      "nome": "GPT-6.1 Sol",
-      "cargo": "Atendente (nova, em teste)",
-      "status": "atual",
-      "desde": "2026-09-29",
-      "preco_entrada_usd": 2,
-      "descricao": "Lançada em 29/09, mesmo preço da Sol. Segundo a OpenAI, chega perto da Astra por um quinto do preço. Ainda sem teste independente.",
-      "onde": "No Work e no Codex, a partir do Plus. Ainda não no chat.",
-      "plano_minimo": "openai-plus",
-      "pill": "claro",
-      "fontes": ["https://openai.com/index/introducing-gpt-6-1-sol/"],
-      "verificado_em": "2026-09-29"
-    },
-    {
-      "id": "gpt-6-astra",
-      "provedor": "openai",
-      "nome": "GPT-6 Astra",
-      "cargo": "Braçal cara",
-      "status": "atual",
-      "desde": "2026-09-03",
-      "preco_entrada_usd": 10,
-      "descricao": "Mexe no computador por você. A mais forte da OpenAI.",
-      "onde": "No Work e no Codex a partir do Plus, com limite menor. No chat, nos planos Pro.",
+      "nome": "GPT-6.2 Astra",
+      "cargo": "Braçal cara (anterior)",
+      "desde": "2026-11-17",
+      "preco_entrada_usd": 8,
+      "descricao": "A GPT-6.3 Astra é mais nova e custa o mesmo em automação.",
       "plano_minimo": "openai-plus",
       "pill": "cinza",
-      "fontes": ["https://openai.com/index/gpt-6-astra/"],
-      "verificado_em": "2026-09-29"
+      "fontes": ["https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732", "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531"],
+      "status": "anterior",
+      "verificado_em": "2026-12-14"
     },
     {
-      "id": "claude-haiku-4-5",
-      "provedor": "anthropic",
-      "nome": "Claude Haiku 4.5",
-      "cargo": "Triagem",
+      "id": "gpt-6-3-astra",
+      "provedor": "openai",
+      "nome": "GPT-6.3 Astra",
+      "cargo": "Braçal cara",
       "status": "atual",
-      "preco_entrada_usd": 1,
-      "descricao": "Separar, classificar e extrair dado. Rápido e barato.",
-      "onde": "Mais usado em automação.",
+      "desde": "2026-12-11",
+      "preco_entrada_usd": 8,
+      "descricao": "Mesmo preço da 6.2 Astra em automação. Segundo a OpenAI, é o modelo mais capaz dela e rende 3 vezes mais uso no Plus e no Pro.",
+      "onde": "No ChatGPT e no Codex, a partir do Plus.",
+      "plano_minimo": "openai-plus",
+      "pill": "cinza",
+      "fontes": ["https://openai.com/index/introducing-gpt-6-3-astra/", "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732", "https://developers.openai.com/api/docs/pricing", "https://developers.openai.com/api/docs/models/gpt-6.3-astra"],
+      "verificado_em": "2026-12-14"
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "provedor": "anthropic",
+      "nome": "Claude Haiku 5.5",
+      "cargo": "Triagem",
+      "desde": "2026-10-07",
+      "preco_entrada_usd": 0.1,
+      "descricao": "Rápido e barato. Segundo a Anthropic, um salto grande sobre o Haiku 4.5. Em automação, pedido muito longo custa mais.",
+      "onde": "No Claude, em todos os planos, e em automação.",
       "plano_minimo": "claude-free",
       "pill": "claro",
-      "fontes": ["https://platform.claude.com/docs/en/about-claude/pricing"],
-      "verificado_em": "2026-09-29"
+      "fontes": ["https://anthropic.com/claude-haiku-5-5", "https://platform.claude.com/docs/en/about-claude/pricing", "https://platform.claude.com/docs/en/models/haiku-5-5/overview", "https://claude.com/pricing"],
+      "status": "atual",
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "claude-sonnet-5-5",
@@ -218,38 +196,12 @@
       "status": "atual",
       "desde": "2026-09-28",
       "preco_entrada_usd": 2,
-      "descricao": "Planilha, proposta, e-mail: quase igual ao Opus 5.5 em trabalho de escritório, segundo a Anthropic, pela metade do preço.",
-      "onde": "Lançado em 28/09. Já é o modelo do Claude grátis.",
+      "descricao": "Mais rápido e metade do preço do Opus 5.5 em automação. Segundo a Anthropic, bom para planilha, documento e apresentação com pedido claro.",
+      "onde": "No Claude.ai, para qualquer pessoa.",
       "plano_minimo": "claude-free",
       "pill": "claro",
-      "fontes": ["https://www.anthropic.com/claude-sonnet-5-5", "https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/"],
-      "verificado_em": "2026-09-29"
-    },
-    {
-      "id": "claude-sonnet-5",
-      "provedor": "anthropic",
-      "nome": "Claude Sonnet 5",
-      "cargo": "Assistente (anterior)",
-      "status": "anterior",
-      "preco_entrada_usd": 2,
-      "descricao": "O 5.5 custa o mesmo e gasta menos por tarefa.",
-      "plano_minimo": "claude-free",
-      "pill": "claro",
-      "fontes": ["https://platform.claude.com/docs/en/about-claude/pricing", "https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/"],
-      "verificado_em": "2026-09-29"
-    },
-    {
-      "id": "claude-opus-5",
-      "provedor": "anthropic",
-      "nome": "Claude Opus 5",
-      "cargo": "Analista antigo",
-      "status": "anterior",
-      "preco_entrada_usd": 5,
-      "descricao": "O 5.5 é mais novo e mais barato. Não tem motivo pra ficar nele.",
-      "plano_minimo": "claude-pro",
-      "pill": "preto",
-      "fontes": ["https://www.anthropic.com/claude-opus-5-5", "https://platform.claude.com/docs/en/about-claude/pricing"],
-      "verificado_em": "2026-09-29"
+      "fontes": ["https://platform.claude.com/docs/en/models/sonnet-5-5/overview", "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work", "https://platform.claude.com/docs/en/about-claude/pricing", "https://claude.com/pricing"],
+      "verificado_em": "2026-12-14"
     },
     {
       "id": "claude-opus-5-5",
@@ -259,26 +211,27 @@
       "status": "atual",
       "desde": "2026-09-22",
       "preco_entrada_usd": 4,
-      "descricao": "Trabalho longo e complicado. No dia a dia de escritório, o Sonnet 5.5 entrega quase igual pela metade do preço.",
-      "onde": "No Claude Pro e Max.",
+      "descricao": "Segundo a Anthropic, o indicado para o trabalho que pede julgamento: pesquisa, análise, documento e planilha.",
+      "onde": "No Claude Pro, Max e planos acima.",
       "plano_minimo": "claude-pro",
       "pill": "preto",
-      "fontes": ["https://www.anthropic.com/claude-opus-5-5", "https://platform.claude.com/docs/en/about-claude/pricing"],
-      "verificado_em": "2026-09-29"
+      "fontes": ["https://platform.claude.com/docs/en/models/opus-5-5/overview.md", "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work", "https://platform.claude.com/docs/en/about-claude/pricing", "https://claude.com/pricing"],
+      "verificado_em": "2026-12-14"
     },
     {
-      "id": "claude-fable-5-1",
+      "id": "claude-fable-5-2",
       "provedor": "anthropic",
-      "nome": "Claude Fable 5.1",
+      "nome": "Claude Fable 5.2",
       "cargo": "Especialista caro",
-      "status": "atual",
-      "preco_entrada_usd": 10,
-      "descricao": "Trabalho longo e complexo, que leva horas.",
-      "onde": "No Claude Max.",
+      "desde": "2026-11-09",
+      "preco_entrada_usd": 8,
+      "descricao": "Segundo a Anthropic, um degrau acima do Opus 5.5 em quase tudo que ela testou.",
+      "onde": "Incluído no Claude Max e Ultra. No Pro, pago à parte com créditos de uso.",
       "plano_minimo": "claude-max",
       "pill": "cinza",
-      "fontes": ["https://claude.com/pricing", "https://platform.claude.com/docs/en/about-claude/pricing"],
-      "verificado_em": "2026-09-29"
+      "fontes": ["https://www.anthropic.com/claude-fable-and-mythos-5-2", "https://platform.claude.com/docs/en/about-claude/pricing", "https://claude.com/pricing", "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"],
+      "status": "atual",
+      "verificado_em": "2026-12-14"
     }
   ],
   "equipe": [
@@ -291,7 +244,7 @@
       "nao": "Não deixa sozinha com cliente irritado."
     },
     {
-      "modelo": "gpt-6-sol",
+      "modelo": "gpt-6-2-sol",
       "cargo": "Atendente",
       "icone": "fone",
       "onde": "No ChatGPT pago ou ligada no WhatsApp da empresa.",
@@ -305,7 +258,7 @@
       "nao": "Não coloca pra responder \"qual o horário?\"."
     },
     {
-      "modelo": "gpt-6-astra",
+      "modelo": "gpt-6-3-astra",
       "cargo": "Braçal",
       "icone": "tela",
       "onde": "No ChatGPT pago. Mexe no computador por você.",
@@ -365,7 +318,7 @@
           "modelo": "gpt-6-luna"
         },
         "anthropic": {
-          "modelo": "claude-haiku-4-5"
+          "modelo": "claude-haiku-5-5"
         }
       }
     },
@@ -376,7 +329,7 @@
       "tipo": "automacao",
       "escolhas": {
         "openai": {
-          "modelo": "gpt-6-sol"
+          "modelo": "gpt-6-2-sol"
         },
         "anthropic": {
           "modelo": "claude-sonnet-5-5"
@@ -390,7 +343,7 @@
       "tipo": "automacao",
       "escolhas": {
         "openai": {
-          "modelo": "gpt-6-sol"
+          "modelo": "gpt-6-2-sol"
         },
         "anthropic": {
           "modelo": "claude-opus-5-5"
@@ -404,7 +357,7 @@
       "tipo": "app",
       "escolhas": {
         "openai": {
-          "modelo": "gpt-6-sol"
+          "modelo": "gpt-6-2-sol"
         },
         "anthropic": {
           "modelo": "claude-sonnet-5-5"
@@ -418,7 +371,7 @@
       "tipo": "app",
       "escolhas": {
         "openai": {
-          "modelo": "gpt-6-sol"
+          "modelo": "gpt-6-2-sol"
         },
         "anthropic": {
           "modelo": "claude-sonnet-5-5"
@@ -432,7 +385,7 @@
       "tipo": "app",
       "escolhas": {
         "openai": {
-          "modelo": "gpt-6-sol"
+          "modelo": "gpt-6-2-sol"
         },
         "anthropic": {
           "modelo": "claude-opus-5-5"
@@ -446,14 +399,14 @@
       "tipo": "app",
       "escolhas": {
         "openai": {
-          "modelo": "gpt-6-astra",
-          "nota": "Plus, no Work"
+          "modelo": "gpt-6-3-astra",
+          "nota": "Plus ou acima"
         },
         "anthropic": {
           "rotulo": "Claude no Chrome",
           "plano": "claude-pro",
           "pill": "claro",
-          "fontes": ["https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome"]
+          "fontes": ["https://claude.com/resources/articles/claude-in-chrome-generally-available"]
         }
       }
     },
@@ -464,11 +417,11 @@
       "tipo": "app",
       "escolhas": {
         "openai": {
-          "modelo": "gpt-6-astra",
+          "modelo": "gpt-6-3-astra",
           "plano": "openai-pro-100"
         },
         "anthropic": {
-          "modelo": "claude-fable-5-1"
+          "modelo": "claude-fable-5-2"
         }
       }
     }
@@ -492,6 +445,83 @@
   },
   "mudancas": [
     {
+      "data": "2026-12-14",
+      "tipo": "plano",
+      "titulo": "Claude tem o plano Ultra",
+      "detalhe": "É o antigo Max 20x, com o mesmo preço. Dá 10x o limite semanal do Pro.",
+      "fontes": ["https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan", "https://claude.com/pricing"]
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "novo",
+      "titulo": "GPT-6.3 Astra chegou",
+      "detalhe": "No ChatGPT e no Codex, a partir do Plus. Segundo a OpenAI, rende 3 vezes mais uso que a 6.2 Astra, pelo mesmo preço em automação.",
+      "fontes": ["https://openai.com/index/introducing-gpt-6-3-astra/", "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"]
+    },
+    {
+      "data": "2026-11-30",
+      "tipo": "correcao",
+      "titulo": "Fable no Claude Pro é pago à parte",
+      "detalhe": "No Pro, o Fable usa créditos de uso. No Max, vem incluído até metade do limite semanal.",
+      "fontes": ["https://claude.com/pricing", "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"]
+    },
+    {
+      "data": "2026-11-30",
+      "tipo": "correcao",
+      "titulo": "Sonnet 5.5 e Opus 5.5: descrição ajustada",
+      "detalhe": "Segundo a Anthropic, o Opus 5.5 é o indicado quando o trabalho pede julgamento. O Sonnet 5.5, quando o pedido é claro.",
+      "fontes": ["https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work"]
+    },
+    {
+      "data": "2026-11-23",
+      "tipo": "novo",
+      "titulo": "GPT-6.2 chegou ao chat do ChatGPT",
+      "detalhe": "Para os planos Plus e Pro.",
+      "fontes": ["https://deploymentsafety.openai.com/gpt-6-2-chatgpt"]
+    },
+    {
+      "data": "2026-11-17",
+      "tipo": "novo",
+      "titulo": "GPT-6.2 Sol e Astra chegaram",
+      "detalhe": "No Work e no Codex, a partir do Plus. A Sol custa o mesmo que a anterior e a Astra ficou mais barata.",
+      "fontes": ["https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531", "https://developers.openai.com/api/docs/pricing.md"]
+    },
+    {
+      "data": "2026-11-17",
+      "tipo": "plano",
+      "titulo": "Pro 200 ganhou o modo Ultrafast na GPT-6.2 Sol",
+      "detalhe": "O Pro 500 tem o modo (mais velocidade) na Sol e na Astra.",
+      "fontes": ["https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531", "https://learn.chatgpt.com/docs/changelog"]
+    },
+    {
+      "data": "2026-11-09",
+      "tipo": "novo",
+      "titulo": "Claude Fable 5.2 chegou",
+      "detalhe": "Mais barato que o Fable 5.1 em automação e, segundo a Anthropic, mais capaz.",
+      "fontes": ["https://www.anthropic.com/claude-fable-and-mythos-5-2", "https://platform.claude.com/docs/en/about-claude/pricing"]
+    },
+    {
+      "data": "2026-10-07",
+      "tipo": "novo",
+      "titulo": "Claude Haiku 5.5 chegou",
+      "detalhe": "Disponível em todos os planos do Claude e bem mais barato que o 4.5 em automação.",
+      "fontes": ["https://www.anthropic.com/claude/haiku", "https://platform.claude.com/docs/en/about-claude/pricing"]
+    },
+    {
+      "data": "2026-11-02",
+      "tipo": "correcao",
+      "titulo": "Claude Max e Fable 5.1 corrigidos",
+      "detalhe": "O Max é 5x o limite do Pro (não 5x a 20x), e existe o Ultra acima dele. O Fable 5.1 está disponível desde o Claude Pro.",
+      "fontes": ["https://support.claude.com/en/articles/11049741-what-is-the-max-plan", "https://www.anthropic.com/claude/fable"]
+    },
+    {
+      "data": "2026-10-07",
+      "tipo": "novo",
+      "titulo": "GPT-6 chegou ao chat do ChatGPT",
+      "detalhe": "No Plus e no Pro o chat passa a usar a GPT-6 Sol. No Free e no Go, a GPT-6 Luna (a partir de 08/10). Work e Codex não mudam.",
+      "fontes": ["https://openai.com/index/gpt-6-for-everyone/"]
+    },
+    {
       "data": "2026-09-29",
       "tipo": "novo",
       "titulo": "GPT-6.1 Sol chegou",
@@ -503,11 +533,7 @@
       "tipo": "plano",
       "titulo": "ChatGPT Pro agora tem 3 níveis",
       "detalhe": "Pro 100, Pro 200 e Pro 500. Só o Pro 500 tem o modo Ultrafast (mais velocidade). A partir de 30/10, o limite do Pro 200 no Work e no Codex cai de 20x para 10x o do Plus.",
-      "fontes": [
-        "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-        "https://thenextweb.com/news/openai-devday-pro-200-usage-cut-pro-500-plan",
-        "https://openai.com/index/devday-2026-recap/"
-      ]
+      "fontes": ["https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers", "https://thenextweb.com/news/openai-devday-pro-200-usage-cut-pro-500-plan", "https://openai.com/index/devday-2026-recap/"]
     },
     {
       "data": "2026-09-29",
